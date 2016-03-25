@@ -1,7 +1,9 @@
 body {
 	background-size: cover;
 }
-
+#hd{
+	margin-top: 40px;
+}
 /*
  *主导航自定义样式
  */
@@ -39,11 +41,73 @@ body {
 /*
  *用户栏自定义样式
  */
+#um{
+  	background: url({STYLEIMGDIR}/userstatus.png) no-repeat;
+  	background-size: cover;
+  	padding-right: 5px;
+}
+#um .avt{
+	position: relative;
+	top: -22px;
+	left: 20px;
+	margin: 0 25px 0 0;
+}
 #um .avt img {
- 	border-radius: 41px;
- 	width: 82px;
- 	height: 82px;
- }
- #um {
- 	background-color: #FFF;
- }
+ 	border-radius: 37px;
+ 	width: 74px;
+ 	height: 74px;
+}
+
+#um .zfj_userItem, .zfj_userInfo {
+	display: inline-block;
+	float: left;
+}
+#um .zfj_userInfo {
+	text-align: right;
+	margin-right: 10px;
+}
+#um .zfj_userItem a{
+	display: block;
+	width: 24px;
+	height: 24px;
+	text-indent: -100px;
+	overflow: hidden;
+	margin: 0px 6px 6px 6px;
+	padding: 2px;
+}
+
+#extcreditmenu, #g_upmine, .zfj_vwmy{
+	background: rgba(255,255,255,0);
+	padding: 0;
+}
+
+/*设置*/
+#um #setup {
+	background: url({STYLEIMGDIR}/admin.png) no-repeat;
+	background-size: cover;
+}
+/*提醒*/
+#um #myprompt {
+	background: url({STYLEIMGDIR}/message.png) no-repeat;
+	background-size: cover;
+}
+/*登出*/
+#um #logout {
+	background: url({STYLEIMGDIR}/power.png) no-repeat;
+	background-size: cover;
+}
+/*其他*/
+#um #zfj_extra{
+	background: url({STYLEIMGDIR}/list.png) no-repeat;
+	background-size: cover;
+}
+/*马甲*/
+#um #myrepeats {
+	background: url({STYLEIMGDIR}/user.png) no-repeat;
+	background-size: cover;
+}
+/*在线状态*/
+#um #loginstatusid{
+	background: url({STYLEIMGDIR}/logout.png) no-repeat;
+	background-size: cover;
+}
