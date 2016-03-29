@@ -1,96 +1,165 @@
+/**
+ * 全局样式
+ */
+::-webkit-input-placeholder {
+	color: #666;
+}
+:-moz-placeholder {
+	color: #666;
+}
+::-moz-placeholder {
+	color: #666;
+}
+:-ms-input-placeholder {
+	color: #666;
+}
+body, input {
+	font-family: "Microsoft Yahei", "Helvetica", "WenQuanYi Micro Hei", sans-serif;
+}
 body {
-	background-size: cover;
+	background-size: contain;
 }
-#hd{
-	margin-top: 90px; 
+#hd {
+	margin-top: 20px;
 }
-.zfj_hd{
-	height: 112px;
+#hd .wp {
+	padding: 0;
 }
-.zfj_wp{
+#hd, .wp, #wp, #ft {
+	width: 960px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.zfj_hd {
+	position: relative;
+	height: 140px;
+}
+.zfj_wp {
 	position: relative;
 }
-/*
- *主导航自定义样式
- */
+/* 主导航 */
+#nv {
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+}
 #nv li {
-	background:url();
+	background: none;
+}
+#nv li a {
+	transition: background 0.2s;
 }
 #nv li a:hover {
 	background: #C06C84;
 	text-decoration: none;
 }
-#nv li a {
-	text-indent: 10px;
-	letter-spacing: 14px;
-	width: 67px;
+#nv, #mu {
+	border-left: none !important;
+	border-right: none !important;
 }
 #toptb {
 	display: none;
 }
 #nv #mn_N9bb8 a {
-	letter-spacing: 0px;
 	padding: 0px;
 	width: 97px;
-	text-indent: 12px;
 }
 #nv #mn_N612d a, #nv #mn_Ne959 a {
-	letter-spacing: 0px;
 	padding: 0px;
 	width: 97px;
-	text-indent: 17px;	
 }
 #qmenu, #qmenu.a {
 	background: #FFF url({STYLEIMGDIR}/quickbg.png) no-repeat 9px 2px;
 	color: #6C5B7B;
-	text-indent: 20px;
+	width: auto;
+	padding: 0 20px 0 30px;
 }
-/*
- *用户栏自定义样式
- */
-#um{
-  	background: url({STYLEIMGDIR}/userstatus.png) no-repeat;
-  	background-size: cover;
-  	padding-right: 5px;
+/* 快捷导航 */
+#qmenu_menu {
+	border: 8px solid #6C5B7B;
+	border-top: none;
+	margin-left: 8px;
+	/* background: url({STYLEIMGDIR}/subnav-bg.png) repeat; */
 }
-#um .avt{
+/* 用户栏 */
+#um {
+	background: url({STYLEIMGDIR}/userstatus.png) no-repeat;
+	background-size: cover;
+	padding: 12px 10px 0 0;
+	box-sizing: border-box;
+	width: 280px;
+	height: 120px;
+	position: absolute;
+	right: 0;
+    bottom: 0;
+	z-index: 2;
+}
+#um .avt {
 	position: relative;
-	top: -22px;
+	top: -30px;
 	left: 20px;
 	margin: 0 25px 0 0;
 }
 #um .avt img {
- 	border-radius: 37px;
- 	width: 74px;
- 	height: 74px;
+	background: none;
+	border-radius: 50%;
+	padding: 0;
+	width: 90px;
+	height: 90px;
+	box-sizing: border-box;
+	border: 5px solid rgba(255, 255, 255, 0.5);
+	transition: border 0.2s;
 }
-
-#um .zfj_userItem, .zfj_userInfo {
+#um .avt:hover img {
+	border: 5px solid rgba(255, 255, 255, 0.8);
+}
+#um .zfj_userItem, #um .zfj_userInfo {
 	display: inline-block;
-	float: left;
+	float: right;
 }
 #um .zfj_userInfo {
 	text-align: right;
-	margin-right: 10px;
+	margin: 5px 10px 0 0;
 }
-#um .zfj_userInfo a{
+#um .zfj_userInfo li {
+	height: 32px;
+	line-height: 32px;
+}
+#um .zfj_userInfo a {
 	color: white;
 }
-#um .zfj_userItem a{
+#um .zfj_userItem a {
 	display: block;
-	width: 24px;
-	height: 24px;
-	text-indent: -100px;
+	width: 25px;
+	height: 25px;
 	overflow: hidden;
-	margin: 0px 6px 6px 6px;
-	padding: 2px;
+	margin: 0px 10px 10px;
 }
-
-#extcreditmenu, #g_upmine, .zfj_vwmy{
-	background: rgba(255,255,255,0);
+#extcreditmenu, #g_upmine, .zfj_vwmy {
+	background: rgba(255, 255, 255, 0);
 	padding: 0;
 }
-
+#um .showmenu {
+	padding: 0;
+}
+#um .showmenu.a {
+	background: none;
+	border-color: transparent;
+}
+/* 首页轮播 */
+#diy1 .frame {
+	border: none;
+	background: transparent;
+}
+.block.move-span {
+	margin: 0 0 20px;
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+	background: rgba(255, 255, 255, 0.5);
+}
+.blocktitle {
+	display: none;
+}
+.dxb_bc {
+	overflow: hidden;
+}
 /*设置*/
 #um #setup {
 	background: url({STYLEIMGDIR}/admin.png) no-repeat;
@@ -107,7 +176,7 @@ body {
 	background-size: cover;
 }
 /*其他*/
-#um #zfj_extra{
+#um #zfj_extra {
 	background: url({STYLEIMGDIR}/list.png) no-repeat;
 	background-size: cover;
 }
@@ -117,92 +186,128 @@ body {
 	background-size: cover;
 }
 /*在线状态*/
-#um #loginstatusid{
+#um #loginstatusid {
 	background: url({STYLEIMGDIR}/logout.png) no-repeat;
 	background-size: cover;
+	color: transparent;
 }
-
-/*
- *搜索框自定义样式
- */
+/* 搜索框 */
 #scbar {
- 	border: 0px;
- 	background: rgba(255,255,255,0);
- 	height: 72px;
- 	margin: 20px 0 20px 0;
+	border: 0px;
+	background: rgba(255, 255, 255, 0);
+	height: 72px;
+	margin: 20px 0 20px 0;
+    overflow: hidden;
 }
-
 .zfj_scbar_bg {
 	display: inline-block;
 	width: 198px;
 	height: 72px;
 	background: url({STYLEIMGDIR}/forumbg.png) no-repeat;
 	margin-right: 20px;
+    float: left;
 }
-
 #scbar_form {
-	display: inline-block;
+    display: inline-block;
+    float: left;
+    margin-top: 20px;
 }
-
 #scbar_form table {
 	height: 47px;
 }
 #scbar .zfj_scbarTxt_td {
- 	background: rgba(255,255,255,0.3);
+	background: rgba(255, 255, 255, 0.3);
 	padding-left: 10px;
 }
-
 #scbar_txt {
- 	border: 0px;
- 	outline: none;
- 	background: rgba(255,255,255,0);
- 	border-right: 1px solid rgb(105,107,107);
- 	height: 28px;
- 	width: 589px;
+	border: 0px;
+	outline: none;
+	background: rgba(255, 255, 255, 0);
+	border-right: 1px solid rgb(105, 107, 107);
+	height: 28px;
+	width: 589px;
+	color: #000 !important;
+	font-size: 14px;
 }
-
 .zfj_scbarType_td {
-	background: rgba(255,255,255,0.3) url({STYLEIMGDIR}/select.png) no-repeat 65px 18px;
+	background: rgba(255, 255, 255, 0.3) url({STYLEIMGDIR}/select.png) no-repeat 65px 21px;
 	width: 90px;
-	font-size: 18px;
-	text-indent: 5px;
+	font-size: 15px;
 }
-
-#scbar .zfj_scbarType_td a{
-	color: black!important;
+#scbar .zfj_scbarType_td a {
+	color: black !important;
 }
-
 .zfj_scbarBtn_td {
 	width: 48px;
 	height: 48px;
-	background: rgb(108,91,123) url({STYLEIMGDIR}/search.png) no-repeat 7px 8px;
+	background: rgb(108, 91, 123) url({STYLEIMGDIR}/search.png) no-repeat 7px 8px;
 }
-
 #scbar_type_menu {
-	background: rgba(255,255,255,0.3);
+	background: rgba(255, 255, 255, 0.8);
+	border: 0px;
+	top: 260px !important;
+	left: 819px !important;
+	width: 80px !important;
+}
+#scbar_type_menu a {
+    height: 30px;
+    line-height: 30px;
 	border: 0px;
 }
-
-#scbar_type_menu a{
-	border: 0px;
+#scbar_type_menu a:hover {
+	background: rgba(255, 255, 255, 0.5);
 }
-/*插件天气*/
+#scbar_btn {
+	width: 48px;
+	height: 48px;
+	outline: none;
+}
+#scbar_btn strong {
+	display: none;
+}
+/* 插件同步登录 */
+.z.wi {
+	position: relative;
+}
+#sso_link {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	background: #6C5B7B;
+	width: 130px;
+}
+#sso_link a {
+	display: block;
+	width: 100%;
+	text-align: center;
+	height: 36px;
+	line-height: 36px;
+	color: white;
+}
+#sso_link a:hover {
+	background: #C06C84;
+	text-decoration: none;
+}
+/* 插件天气 */
 #toptbmsg {
 	position: absolute;
-	top: 94px;
-	background: rgba(255,255,255,0.3);
-	width: 920px;
-	z-index: -999;
-	padding: 5px 0 5px 0;
+	bottom: 0;
+	background: rgba(255, 255, 255, 0.3);
+	width: 100%;
+	height: 30px;
+	line-height: 30px;
 }
-#toptbxl, #toptbweather {
-	margin: 0 70px 0;
+#toptbmsg > div > span {
+	display: inline-block;
+	margin-left: 10px;
+	margin-right: 60px;
+	color: #000;
 }
 .zfj_frame {
 	background: rgba(255, 255, 255, 0);
 	border: 0px;
 }
-.zfj_frame .block{
+.zfj_frame .block {
 	margin: 0;
 }
 #zfj_ul {
@@ -220,7 +325,7 @@ body {
 }
 #zfj_ul .white li, #zfj_ul .pink li {
 	display: inline-block;
-	width:19%;
+	width: 19%;
 	height: 35px;
 	line-height: 35px;
 	text-align: center;
@@ -230,4 +335,58 @@ body {
 }
 .pink .zfj_ul_header {
 	background: rgba(192, 108, 132, 0.5);
+}
+/* 插件提醒 */
+#my_calendar {
+	position: absolute;
+	line-height: 1.2em;
+	text-align: center;
+	font-size: 16px;
+	box-sizing: border-box;
+	background: #FFF;
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+}
+#tb_header {
+	background: #FFF;
+	font-size: 0.8em;
+	color: rgb(188, 188, 185);
+	height: 30px;
+	line-height: 30px;
+}
+.my_datename {
+	font-family: "微软雅黑", "SimKai", "仿宋";
+	margin: 0 5px;
+	color: black;
+}
+#my_calendar table {
+	width: 100%;
+	height: 100%;
+}
+#my_time span {
+	font-weight: bold;
+	font-family: "Consolas", "Courier New", "Lucida Console";
+	display: inline-block;
+	width: 2em;
+}
+#mytime {
+	margin: 5px 0 5px;
+}
+#mc_day, #mc_hour, #mc_min, #mc_sec {
+	display: inline-block;
+	margin-bottom: 5px;
+}
+#td_day, #td_hour, #td_min, #td_sec {
+	background: rgb(53, 92, 125);
+	height: 60px;
+	width: 62px;
+	color: white;
+}
+#td_day, #td_hour, #td_min {
+	border-right: 1px solid gray;
+}
+/* 各种底色 */
+.ct2_a {
+	background: rgba(255, 255, 255, 0.3);
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+	border: 1px solid #EEE;
 }
