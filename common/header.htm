@@ -114,12 +114,23 @@
 					<!--{hook/global_myitem_extra}-->
 				</ul>
 			<!--{/if}-->
+			<!--{if ($_G['group']['allowmanagearticle'] || $_G['group']['allowpostarticle'] || $_G['group']['allowdiy'] || getstatus($_G['member']['allowadmincp'], 4) || getstatus($_G['member']['allowadmincp'], 6) || getstatus($_G['member']['allowadmincp'], 2) || getstatus($_G['member']['allowadmincp'], 3))}-->
+			<ul id="zfj_extra_menu" class="p_pop" style="display: none;">
+					<a href="portal.php?mod=portalcp"><!--{if $_G['setting']['portalstatus'] }-->{lang portal_manage}<!--{else}-->{lang portal_block_manage}<!--{/if}--></a>
+				<!--{/if}-->
+				<!--{if $_G['uid'] && $_G['group']['radminid'] > 1}-->
+					<a href="forum.php?mod=modcp&fid=$_G[fid]" target="_blank">{lang forum_manager}</a>
+				<!--{/if}-->
+				<!--{if $_G['uid'] && getstatus($_G['member']['allowadmincp'], 1)}-->
+					<a href="admin.php" target="_blank">{lang admincp}</a>
+			</ul>
+			<!--{/if}-->
 			<!--{subtemplate common/header_qmenu}-->
 		<!--{/if}-->
 
 		<!--{ad/headerbanner/wp a_h}-->
 		<div id="hd">
-			<div class="wp">
+			<div class="wp zfj_wp">
 				<div class="hdc cl zfj_hd">
 					<!--{eval $mnid = getcurrentnav();}-->
 					<div id="zfj_calendar">

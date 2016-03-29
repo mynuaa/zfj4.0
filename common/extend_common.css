@@ -7,6 +7,9 @@ body {
 .zfj_hd{
 	height: 112px;
 }
+.zfj_wp{
+	position: relative;
+}
 /*
  *主导航自定义样式
  */
@@ -183,12 +186,12 @@ body {
 #scbar_type_menu a{
 	border: 0px;
 }
-
+/*插件天气*/
 #toptbmsg {
 	position: absolute;
-	top: 184px;
+	top: 94px;
 	background: rgba(255,255,255,0.3);
-	width: 960px;
+	width: 920px;
 	z-index: -999;
 	padding: 5px 0 5px 0;
 }

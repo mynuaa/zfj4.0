@@ -32,7 +32,7 @@
 			<!--{hook/global_usernav_extra1}-->
 		</li>
 		<li>
-			<a href="javascript:;" title="其他" class="zfj_extra" id="zfj_extra" onmouseover="delayShow(this, function(){showMenu({'ctrlid':'zfj_extra', 'duration': 2})})"><!-- 其他 --></a>
+			<a href="javascript:;" title="其他" class="zfj_extra" id="zfj_extra" onmouseover="showMenu({'ctrlid':'zfj_extra'})"><!-- 其他 --></a>
 		</li>
 		<li>
 			<!--{if $_G['group']['allowinvisible']}-->
@@ -42,17 +42,6 @@
 			<!--{/if}-->
 		</li>
 	</ul>
-	<div id="zfj_extra_menu" class="p_pop" style="display:none">
-		<!--{if ($_G['group']['allowmanagearticle'] || $_G['group']['allowpostarticle'] || $_G['group']['allowdiy'] || getstatus($_G['member']['allowadmincp'], 4) || getstatus($_G['member']['allowadmincp'], 6) || getstatus($_G['member']['allowadmincp'], 2) || getstatus($_G['member']['allowadmincp'], 3))}-->
-			<a href="portal.php?mod=portalcp"><!--{if $_G['setting']['portalstatus'] }-->{lang portal_manage}<!--{else}-->{lang portal_block_manage}<!--{/if}--></a>
-		<!--{/if}-->
-		<!--{if $_G['uid'] && $_G['group']['radminid'] > 1}-->
-			<a href="forum.php?mod=modcp&fid=$_G[fid]" target="_blank">{lang forum_manager}</a>
-		<!--{/if}-->
-		<!--{if $_G['uid'] && getstatus($_G['member']['allowadmincp'], 1)}-->
-			<a href="admin.php" target="_blank">{lang admincp}</a>
-		<!--{/if}-->
-	</div>
 </div>
 <!--{elseif !empty($_G['cookie']['loginuser'])}-->
 <p>
