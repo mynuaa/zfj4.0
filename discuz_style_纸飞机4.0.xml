@@ -2,7 +2,7 @@
 <root>
 	<item id="Title"><![CDATA[Discuz! Style]]></item>
 	<item id="Version"><![CDATA[X3.2]]></item>
-	<item id="Time"><![CDATA[2016-03-24 19:03]]></item>
+	<item id="Time"><![CDATA[2016-03-29 13:20]]></item>
 	<item id="From"><![CDATA[Discuz! Board (http://localhost/mynuaa/)]]></item>
 	<item id="Data">
 		<item id="styleid"><![CDATA[2]]></item>
@@ -47,7 +47,7 @@
 			<item id="font"><![CDATA[Tahoma,Helvetica,'SimSun',sans-serif]]></item>
 			<item id="styleimgdir"><![CDATA[/template/zfj4.0/images]]></item>
 			<item id="imgdir"><![CDATA[]]></item>
-			<item id="boardimg"><![CDATA[logo.png]]></item>
+			<item id="boardimg"><![CDATA[]]></item>
 			<item id="available"><![CDATA[]]></item>
 			<item id="headertext"><![CDATA[#444]]></item>
 			<item id="footertext"><![CDATA[#666]]></item>
