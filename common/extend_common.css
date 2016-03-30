@@ -17,7 +17,14 @@ body, input {
 	font-family: "Microsoft Yahei", "Helvetica", "WenQuanYi Micro Hei", sans-serif;
 }
 body {
-	background-size: contain;
+	width: 100%;
+	min-width: 960px;
+	background: url({STYLEIMGDIR}/bg.gif) #FFF no-repeat;
+}
+@media screen and (min-width: 1440px) {
+	body {
+		background-size: 100%;
+	}
 }
 #hd {
 	margin-top: 20px;
