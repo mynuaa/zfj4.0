@@ -19,7 +19,7 @@ body, input {
 body {
 	width: 100%;
 	min-width: 960px;
-	background: url({STYLEIMGDIR}/bg.gif) #FFF no-repeat;
+	background: url({STYLEIMGDIR}/bg.png) #FFF no-repeat;
 }
 @media screen and (min-width: 1440px) {
 	body {
