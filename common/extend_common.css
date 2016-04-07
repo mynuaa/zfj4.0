@@ -151,6 +151,9 @@ body {
 	background: none;
 	border-color: transparent;
 }
+#fjump_menu {
+	display: none !important;
+}
 /* 首页轮播 */
 #diy1 .frame {
 	border: none;
