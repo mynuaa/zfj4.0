@@ -46,6 +46,13 @@
 							</item>
 						</item>
 					</item>
+					<item id="block`portal_block_116">
+						<item id="attr">
+							<item id="name"><![CDATA[portal_block_116]]></item>
+							<item id="className"><![CDATA[block move-span]]></item>
+							<item id="titles"><![CDATA[]]></item>
+						</item>
+					</item>
 				</item>
 			</item>
 		</item>
@@ -137,7 +144,7 @@ runslideshow();
 				<item id="cachetimerange"><![CDATA[]]></item>
 				<item id="punctualupdate"><![CDATA[0]]></item>
 				<item id="hidedisplay"><![CDATA[0]]></item>
-				<item id="dateline"><![CDATA[1459274039]]></item>
+				<item id="dateline"><![CDATA[1477470628]]></item>
 				<item id="notinherited"><![CDATA[0]]></item>
 				<item id="isblank"><![CDATA[1]]></item>
 			</item>
@@ -163,24 +170,7 @@ runslideshow();
 					<item id="fields">
 					</item>
 					<item id="template">
-						<item id="raw"><![CDATA[<style>
-.tbl_left,.tbl_right{
-	float:left;
-	font-size:15px;
-	line-height:40px;
-	text-align:center;
-}
-.tbl_left{
-	width:16%;
-	background:url(template/zfj4.0/images/tbl_left.png);
-	color:#FFF;
-}
-.tbl_right{
-	width:84%;
-	background:rgba(255,255,255,0.8);
-}
-</style>
-<table class="tbl_left">
+						<item id="raw"><![CDATA[<table class="tbl_left">
 	<tr>
 		<td>常用网站</td>
 	</tr>
@@ -229,7 +219,7 @@ runslideshow();
 						<item id="loop">
 						</item>
 					</item>
-					<item id="hash"><![CDATA[e67af469]]></item>
+					<item id="hash"><![CDATA[09b55c07]]></item>
 				</item>
 				<item id="picwidth"><![CDATA[0]]></item>
 				<item id="picheight"><![CDATA[0]]></item>
@@ -252,7 +242,108 @@ runslideshow();
 				<item id="cachetimerange"><![CDATA[]]></item>
 				<item id="punctualupdate"><![CDATA[0]]></item>
 				<item id="hidedisplay"><![CDATA[0]]></item>
-				<item id="dateline"><![CDATA[1459275464]]></item>
+				<item id="dateline"><![CDATA[1477471873]]></item>
+				<item id="notinherited"><![CDATA[0]]></item>
+				<item id="isblank"><![CDATA[0]]></item>
+			</item>
+			<item id="116">
+				<item id="bid"><![CDATA[116]]></item>
+				<item id="blockclass"><![CDATA[html_html]]></item>
+				<item id="blocktype"><![CDATA[0]]></item>
+				<item id="name"><![CDATA[瓷砖展示]]></item>
+				<item id="title"><![CDATA[]]></item>
+				<item id="classname"><![CDATA[]]></item>
+				<item id="summary"><![CDATA[<a href="" target="_blank" class="portal_tile forum">
+	<div class="portal_tile_shadow">
+		<div class="portal_tile_title">纸飞机论坛</div>
+		<div class="portal_tile_content">作为一个网络社区，论坛是其中必不可少的元素。日常、时事、技术、交友、周边兑换……只要你敢想，我们就敢做！</div>
+	</div>
+</a>
+<a href="/mall" target="_blank" class="portal_tile mall">
+	<div class="portal_tile_shadow">
+		<div class="portal_tile_title">南航 Mall</div>
+		<div class="portal_tile_content">这里是南航人自己的二手交易平台，在这里你可以出售二手物品，甚至拥有自己的店铺。Come on baby, buy me!</div>
+	</div>
+</a>
+<a href="" target="_blank" class="portal_tile app">
+	<div class="portal_tile_shadow">
+		<div class="portal_tile_title">纸飞机 APP</div>
+		<div class="portal_tile_content">实现了网站的大部分社交功能：获取信息、发布、回复、私信等。觉得用手机刷论坛特别费流量？不如试一试 APP。</div>
+	</div>
+</a>
+<a href="" target="_blank" class="portal_tile wechat">
+	<div class="portal_tile_shadow">
+		<div class="portal_tile_title">微信公众号</div>
+		<div class="portal_tile_content">关注“南航纸飞机”（nuaazfj）微信公众号，可以预约电脑维修和物资借用，上面还会经常推一些好玩的内容！</div>
+	</div>
+</a>
+<a href="" target="_blank" class="portal_tile video">
+	<div class="portal_tile_shadow">
+		<div class="portal_tile_title">视频区</div>
+		<div class="portal_tile_content">纸飞机有着丰富多彩的线下活动。不管你是亲历现场还是初来乍到，都可以看一看这里，这里有无数人的回忆。可以发弹幕吐槽哦！</div>
+	</div>
+</a>
+<a href="" target="_blank" class="portal_tile volunteer">
+	<div class="portal_tile_shadow">
+		<div class="portal_tile_title">小红帽</div>
+		<div class="portal_tile_content">纸飞机与校青协合作出品，这里是南航官方的志愿服务认证平台！想通过支援活动实现自己的价值？戳这里是最正确的选择！</div>
+	</div>
+</a>]]></item>
+				<item id="uid"><![CDATA[1]]></item>
+				<item id="username"><![CDATA[Click_04]]></item>
+				<item id="styleid"><![CDATA[0]]></item>
+				<item id="blockstyle"><![CDATA[]]></item>
+				<item id="picwidth"><![CDATA[0]]></item>
+				<item id="picheight"><![CDATA[0]]></item>
+				<item id="target"><![CDATA[blank]]></item>
+				<item id="dateformat"><![CDATA[Y-m-d]]></item>
+				<item id="dateuformat"><![CDATA[0]]></item>
+				<item id="script"><![CDATA[blank]]></item>
+				<item id="param">
+					<item id="content"><![CDATA[<a href=\"\" target=\"_blank\" class=\"portal_tile forum\">
+	<div class=\"portal_tile_shadow\">
+		<div class=\"portal_tile_title\">纸飞机论坛</div>
+		<div class=\"portal_tile_content\">作为一个网络社区，论坛是其中必不可少的元素。日常、时事、技术、交友、周边兑换……只要你敢想，我们就敢做！</div>
+	</div>
+</a>
+<a href=\"/mall\" target=\"_blank\" class=\"portal_tile mall\">
+	<div class=\"portal_tile_shadow\">
+		<div class=\"portal_tile_title\">南航 Mall</div>
+		<div class=\"portal_tile_content\">这里是南航人自己的二手交易平台，在这里你可以出售二手物品，甚至拥有自己的店铺。Come on baby, buy me!</div>
+	</div>
+</a>
+<a href=\"\" target=\"_blank\" class=\"portal_tile app\">
+	<div class=\"portal_tile_shadow\">
+		<div class=\"portal_tile_title\">纸飞机 APP</div>
+		<div class=\"portal_tile_content\">实现了网站的大部分社交功能：获取信息、发布、回复、私信等。觉得用手机刷论坛特别费流量？不如试一试 APP。</div>
+	</div>
+</a>
+<a href=\"\" target=\"_blank\" class=\"portal_tile wechat\">
+	<div class=\"portal_tile_shadow\">
+		<div class=\"portal_tile_title\">微信公众号</div>
+		<div class=\"portal_tile_content\">关注“南航纸飞机”（nuaazfj）微信公众号，可以预约电脑维修和物资借用，上面还会经常推一些好玩的内容！</div>
+	</div>
+</a>
+<a href=\"\" target=\"_blank\" class=\"portal_tile video\">
+	<div class=\"portal_tile_shadow\">
+		<div class=\"portal_tile_title\">视频区</div>
+		<div class=\"portal_tile_content\">纸飞机有着丰富多彩的线下活动。不管你是亲历现场还是初来乍到，都可以看一看这里，这里有无数人的回忆。可以发弹幕吐槽哦！</div>
+	</div>
+</a>
+<a href=\"\" target=\"_blank\" class=\"portal_tile volunteer\">
+	<div class=\"portal_tile_shadow\">
+		<div class=\"portal_tile_title\">小红帽</div>
+		<div class=\"portal_tile_content\">纸飞机与校青协合作出品，这里是南航官方的志愿服务认证平台！想通过支援活动实现自己的价值？戳这里是最正确的选择！</div>
+	</div>
+</a>]]></item>
+					<item id="items"><![CDATA[10]]></item>
+				</item>
+				<item id="shownum"><![CDATA[10]]></item>
+				<item id="cachetime"><![CDATA[0]]></item>
+				<item id="cachetimerange"><![CDATA[0,0]]></item>
+				<item id="punctualupdate"><![CDATA[0]]></item>
+				<item id="hidedisplay"><![CDATA[0]]></item>
+				<item id="dateline"><![CDATA[1477472803]]></item>
 				<item id="notinherited"><![CDATA[0]]></item>
 				<item id="isblank"><![CDATA[0]]></item>
 			</item>

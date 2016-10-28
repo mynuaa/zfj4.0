@@ -176,7 +176,7 @@
 
 			<!--{eval $forumcolwidth = (floor(100 / $forumcolumns) - 0.1).'%';}-->
 
-			<div class="bm bmw {if $forumcolumns} flg{/if} cl">
+			<div class="bm bmw {if $forumcolumns}flg{/if} cl">
 				<div class="bm_h cl">
 					<span class="o">
 						<img id="category_-1_img" src="{IMGDIR}/$collapse['collapseimg_-1']" title="{lang spread}" alt="{lang spread}" onclick="toggle_collapse('category_-1');" />
@@ -232,7 +232,7 @@
 
 			<!--{eval $forumcolwidth = (floor(100 / $forumcolumns) - 0.1).'%';}-->
 
-			<div class="bm bmw {if $forumcolumns} flg{/if} cl">
+			<div class="bm bmw {if $forumcolumns}flg{/if} cl">
 				<div class="bm_h cl">
 					<span class="o">
 						<img id="category_0_img" src="{IMGDIR}/$collapse['collapseimg_0']" title="{lang spread}" alt="{lang spread}" onclick="toggle_collapse('category_0');" />
@@ -335,7 +335,7 @@
 		<!--{/if}-->
 		<!--{loop $catlist $key $cat}-->
 			<!--{hook/index_catlist $cat[fid]}-->
-			<div class="bm bmw {if $cat['forumcolumns']} flg{/if} cl">
+			<div class="bm bmw {if $cat['forumcolumns']}flg{/if} cl">
 				<div class="bm_h cl">
 					<span class="o">
 						<img id="category_$cat[fid]_img" src="{IMGDIR}/$cat[collapseimg]" title="{lang spread}" alt="{lang spread}" onclick="toggle_collapse('category_$cat[fid]');" />
@@ -344,6 +344,27 @@
 					<!--{eval $caturl = !empty($cat['domain']) && !empty($_G['setting']['domain']['root']['forum']) ? 'http://'.$cat['domain'].'.'.$_G['setting']['domain']['root']['forum'] : '';}-->
 					<h2><a href="{if !empty($caturl)}$caturl{else}forum.php?gid=$cat[fid]{/if}" style="{if $cat[extra][namecolor]}color: {$cat[extra][namecolor]};{/if}">$cat[name]</a></h2>
 				</div>
+				<!--{eval $cat_qbtj_id = substr(md5($cat[name]), 0, 6); }-->
+				<!--{if $cat[name] == '我的南航'}-->
+					<!--[diy=qbtj_wdnh]-->
+					<!--[/diy]-->
+				<!--{/if}-->
+				<!--{if $cat[name] == '学术科技'}-->
+					<!--[diy=qbtj_xskj]-->
+					<!--[/diy]-->
+				<!--{/if}-->
+				<!--{if $cat[name] == '文体艺术'}-->
+					<!--[diy=qbtj_wtys]-->
+					<!--[/diy]-->
+				<!--{/if}-->
+				<!--{if $cat[name] == '娱乐休闲'}-->
+					<!--[diy=qbtj_ylxx]-->
+					<!--[/diy]-->
+				<!--{/if}-->
+				<!--{if $cat[name] == '情感交流'}-->
+					<!--[diy=qbtj_qgjl]-->
+					<!--[/diy]-->
+				<!--{/if}-->
 				<div id="category_$cat[fid]" class="bm_c" style="{echo $collapse['category_'.$cat[fid]]}">
 					<table cellspacing="0" cellpadding="0" class="fl_tb">
 						<tr>

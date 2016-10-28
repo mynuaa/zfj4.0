@@ -19,7 +19,16 @@ body, input {
 body {
 	width: 100%;
 	min-width: 960px;
+}
+#body_background {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
 	background: url({STYLEIMGDIR}/bg.png) #FFF no-repeat;
+	background-size: cover;
+	z-index: -1;
 }
 @media screen and (min-width: 1440px) {
 	body {
@@ -27,7 +36,7 @@ body {
 	}
 }
 #hd {
-	margin-top: 20px;
+	margin: 20px 0;
 }
 #hd .wp {
 	padding: 0;
@@ -36,6 +45,13 @@ body {
 	width: 960px;
 	margin-left: auto;
 	margin-right: auto;
+}
+#wp .cl {
+	width: 100%;
+	box-sizing: border-box;
+}
+.plugin .bm_h {
+	border-top: none;
 }
 .zfj_hd {
 	position: relative;
@@ -47,6 +63,7 @@ body {
 /* 主导航 */
 #nv {
 	box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+	overflow: visible;
 }
 #nv li {
 	background: none;
@@ -65,13 +82,8 @@ body {
 #toptb {
 	display: none;
 }
-#nv #mn_N9bb8 a {
-	padding: 0px;
-	width: 97px;
-}
-#nv #mn_N612d a, #nv #mn_Ne959 a {
-	padding: 0px;
-	width: 97px;
+.mn {
+	overflow: visible;
 }
 #qmenu, #qmenu.a {
 	background: #FFF url({STYLEIMGDIR}/quickbg.png) no-repeat 9px 2px;
@@ -84,9 +96,28 @@ body {
 	border: 8px solid #6C5B7B;
 	border-top: none;
 	margin-left: 8px;
-	/* background: url({STYLEIMGDIR}/subnav-bg.png) repeat; */
+	width: auto;
+	min-width: 360px;
+}
+#qmenu_menu:before, #scbar_type_menu:before {
+	content: '';
+	display: block;
+	position: absolute;
+	top: -8px;
+	left: 0;
+	height: 8px;
+	background: #6C5B7B;
+}
+#qmenu_menu:before {
+	right: 120px;
+}
+#scbar_type_menu:before {
+	right: 52px;
 }
 /* 用户栏 */
+#lsform {
+	display: none;
+}
 #um {
 	background: url({STYLEIMGDIR}/userstatus.png) no-repeat;
 	background-size: cover;
@@ -124,25 +155,37 @@ body {
 }
 #um .zfj_userInfo {
 	text-align: right;
-	margin: 5px 10px 0 0;
+	margin-right: 10px;
+	position: absolute;
+	right: 93px;
+	top: 10px;
+	width: 160px;
 }
 #um .zfj_userInfo li {
-	height: 32px;
-	line-height: 32px;
+	height: 35px;
+	line-height: 35px;
 }
 #um .zfj_userInfo a {
-	color: white;
+	color: #FFF !important;
 }
 #um .zfj_userItem a {
 	display: block;
 	width: 25px;
 	height: 25px;
 	overflow: hidden;
-	margin: 0px 10px 10px;
+	margin: 5px 10px 10px;
 }
 #extcreditmenu, #g_upmine, .zfj_vwmy {
-	background: rgba(255, 255, 255, 0);
+	background: transparent;
 	padding: 0;
+	width: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.zfj_vwmy {
+	position: absolute;
+	right: 0;
 }
 #um .showmenu {
 	padding: 0;
@@ -159,10 +202,12 @@ body {
 	border: none;
 	background: transparent;
 }
-.block.move-span {
+#nv_portal .block.move-span, .fl.bm, #diy1 .frame {
+	box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
 	margin: 0 0 20px;
-	box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
-	background: rgba(255, 255, 255, 0.5);
+}
+#nv_portal #diy1 .frame {
+	box-shadow: none;
 }
 .blocktitle {
 	display: none;
@@ -202,78 +247,113 @@ body {
 	color: transparent;
 }
 /* 搜索框 */
-#scbar {
-	border: 0px;
-	background: rgba(255, 255, 255, 0);
-	height: 72px;
-	margin: 20px 0 20px 0;
-    overflow: hidden;
-}
-.zfj_scbar_bg {
+.zfj_scbarType_div, .zfj_scbarTxt_div, .zfj_scbarBtn_div {
 	display: inline-block;
-	width: 198px;
-	height: 72px;
-	background: url({STYLEIMGDIR}/forumbg.png) no-repeat;
-	margin-right: 20px;
-    float: left;
+	position: relative;
+	vertical-align: bottom;
 }
-#scbar_form {
-    display: inline-block;
-    float: left;
-    margin-top: 20px;
+#scbar {
+    position: relative;
+	border: none;
+	background: none;
+    height: 24px;
+    line-height: 24px;
+    margin: 5px 20px 4px 0;
+    float: right;
+    overflow: visible;
 }
-#scbar_form table {
-	height: 47px;
+#scbar_txt::-webkit-input-placeholder {
+	color: rgba(255, 255, 255, 0.3);;
 }
-#scbar .zfj_scbarTxt_td {
-	background: rgba(255, 255, 255, 0.3);
-	padding-left: 10px;
+#scbar_txt:-moz-placeholder {
+	color: rgba(255, 255, 255, 0.3);;
+}
+#scbar_txt::-moz-placeholder {
+	color: rgba(255, 255, 255, 0.3);;
+}
+#scbar_txt:-ms-input-placeholder {
+	color: rgba(255, 255, 255, 0.3);;
 }
 #scbar_txt {
-	border: 0px;
 	outline: none;
-	background: rgba(255, 255, 255, 0);
-	border-right: 1px solid rgb(105, 107, 107);
-	height: 28px;
-	width: 589px;
-	color: #000 !important;
-	font-size: 14px;
+	background: transparent;
+	border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+	color: rgba(255, 255, 255, 0.3) !important;
+	font-size: 12px;
+	width: 110px;
+	-webkit-transition: all 0.2s ease-out;
+	-moz-transition: all 0.2s ease-out;
+	-ms-transition: all 0.2s ease-out;
+	-o-transition: all 0.2s ease-out;
+	transition: all 0.2s ease-out;
 }
-.zfj_scbarType_td {
-	background: rgba(255, 255, 255, 0.3) url({STYLEIMGDIR}/select.png) no-repeat 65px 21px;
-	width: 90px;
-	font-size: 15px;
+#scbar_txt:focus {
+	border-bottom: 1px solid #FFF;
+	color: #FFF !important;
+	width: 220px;
 }
-#scbar .zfj_scbarType_td a {
-	color: black !important;
-}
-.zfj_scbarBtn_td {
-	width: 48px;
-	height: 48px;
-	background: rgb(108, 91, 123) url({STYLEIMGDIR}/search.png) no-repeat 7px 8px;
+#scbar_type {
+	padding: 0 10px;
+	margin: 0 8px;
+	background: #FFF;
+	color: #6C5B7B !important;
+	font-weight: bold;
+	display: inline-block;
+	box-sizing: border-box;
+	text-align: center;
 }
 #scbar_type_menu {
-	background: rgba(255, 255, 255, 0.8);
-	border: 0px;
-	top: 260px !important;
-	left: 819px !important;
-	width: 80px !important;
+	position: absolute;
+	border: none;
+	top: 30px !important;
+	left: auto !important;
+	right: 0 !important;
+	z-index: 1;
+	padding: 0 8px 8px;
+	background: #6C5B7B;
+	width: 70px;
 }
-#scbar_type_menu a {
-    height: 30px;
-    line-height: 30px;
-	border: 0px;
+#scbar_type_menu li {
+	width: 70px;
+	height: 30px;
+	line-height: 30px;
+	font-weight: normal;
+	padding-right: 0;
+	float: none;
 }
-#scbar_type_menu a:hover {
-	background: rgba(255, 255, 255, 0.5);
+#scbar_type_menu li a {
+	width: 70px;
+	height: 30px;
+	padding: 0;
+	font-size: 12px;
+	text-align: center;
+	border-bottom: none;
+	color: #000 !important;
+	background: #FFF;
+}
+#scbar_type_menu li a:hover {
+	background: #E5EDF2;
 }
 #scbar_btn {
-	width: 48px;
-	height: 48px;
+	background: url({STYLEIMGDIR}/search.png) no-repeat;
+	background-size: cover;
+	width: 24px;
+	height: 24px;
 	outline: none;
 }
-#scbar_btn strong {
-	display: none;
+#sg {
+	background: #FFF;
+	width:316px;
+	border: 1px solid #B2C7DA;
+}
+#sg li {
+	padding:0 8px;
+	line-height:30px;
+	font-size:14px;
+}
+#sg li span {
+	color:#999;
 }
 /* 插件同步登录 */
 .z.wi {
@@ -395,8 +475,160 @@ body {
 	border-right: 1px solid gray;
 }
 /* 各种底色 */
-.ct2_a {
-	background: rgba(255, 255, 255, 0.3);
-	box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
-	border: 1px solid #EEE;
+.dxb_bc > * {
+	float: left;
+}
+.tbl_left, .tbl_right {
+	font-size: 15px;
+	line-height: 36px;
+	text-align: center;
+}
+.tbl_left tr:nth-child(even), .tbl_right tr:nth-child(even) {
+	background: rgba(0, 0, 0, 0.05);
+}
+.tbl_left {
+	width: 16%;
+	background: url({STYLEIMGDIR}/tbl_left.png) no-repeat;
+	color: #FFF;
+}
+.tbl_right {
+	width: 84%;
+	background: rgba(255, 255, 255, 0.8);
+}
+/* 瓷砖简介 */
+.portal_tile {
+	float: left;
+	width: 320px;
+	height: 150px;
+	background-color: #666;
+	background-repeat: no-repeat;
+	color: #FFF;
+	overflow: hidden;
+	text-decoration: none !important;
+	background-size: 100%;
+	background-position: center;
+	-webkit-transition: all 0.3s;
+	-moz-transition: all 0.3s;
+	-ms-transition: all 0.3s;
+	-o-transition: all 0.3s;
+	transition: all 0.3s;
+}
+.portal_tile_shadow {
+	width: 100%;
+	height: 150px;
+	box-sizing: border-box;
+	padding: 20px;
+	background: rgba(0, 0, 0, 0.8);
+	-webkit-transform: translateY(100%);
+	-moz-transform: translateY(100%);
+	-ms-transform: translateY(100%);
+	-o-transform: translateY(100%);
+	transform: translateY(100%);
+	-webkit-transition: all 0.3s;
+	-moz-transition: all 0.3s;
+	-ms-transition: all 0.3s;
+	-o-transition: all 0.3s;
+	transition: all 0.3s;
+}
+.portal_tile:hover {
+	background-size: 150%;
+}
+.portal_tile:hover .portal_tile_shadow {
+	-webkit-transform: translateY(0);
+	-moz-transform: translateY(0);
+	-ms-transform: translateY(0);
+	-o-transform: translateY(0);
+	transform: translateY(0);
+}
+.portal_tile_title {
+	font-size: 1.5em;
+	font-weight: normal;
+	text-align: center;
+	margin: 10px 5px;
+}
+.portal_tile.forum {
+	background-image: url({STYLEIMGDIR}/tiles/forum.png);
+}
+.portal_tile.mall {
+	background-image: url({STYLEIMGDIR}/tiles/mall.png);
+}
+.portal_tile.app {
+	background-image: url({STYLEIMGDIR}/tiles/app.png);
+}
+.portal_tile.wechat {
+	background-image: url({STYLEIMGDIR}/tiles/wechat.png);
+}
+.portal_tile.video {
+	background-image: url({STYLEIMGDIR}/tiles/video.png);
+}
+.portal_tile.volunteer {
+	background-image: url({STYLEIMGDIR}/tiles/volunteer.png);
+}
+[id^=qbtj] {
+    padding: 10px;
+}
+.block_title {
+	margin-bottom: 0 !important;
+
+}
+/* 弹出菜单 */
+#extcreditmenu_menu, #g_upmine_menu, .black_pop {
+	position: relative;
+	margin-top: 12px;
+	margin-left: -10px;
+	border: 1px solid #DDD;
+	background: #333;
+	color: #DDD;
+	border-radius: 4px;
+	padding: 10px;
+}
+#extcreditmenu_menu:before, #g_upmine_menu:before, .black_pop:before {
+	content: '';
+	display: block;
+	position: absolute;
+	background: #333;
+	border: 1px solid #DDD;
+	top: -5px;
+	left: 17px;
+	width: 10px;
+	height: 10px;
+	transform: rotate(45deg);
+	overflow: hidden;
+	z-index: 1;
+}
+#extcreditmenu_menu:after, #g_upmine_menu:after, .black_pop:after {
+	content: '';
+	display: block;
+	background: #333;
+	position: absolute;
+	top: 0;
+	left: 3px;
+	right: 3px;
+	height: 10px;
+	z-index: 2;
+}
+#extcreditmenu_menu a, #g_upmine_menu a, .black_pop a {
+	color: #DDD;
+	border-bottom: none;
+	line-height: 28px;
+	padding: 0 10px;
+}
+#extcreditmenu_menu a:hover, #g_upmine_menu a:hover, .black_pop a:hover {
+	background: rgba(255, 255, 255, 0.2);
+	color: #FFF;
+}
+#myprompt_menu em {
+	margin: 7px 7px 7px 0;
+}
+#extcreditmenu_menu .ignore_notice, #g_upmine_menu .ignore_notice, .black_pop .ignore_notice {
+	z-index: 3;
+}
+#extcreditmenu_menu .ignore_notice, #g_upmine_menu .ignore_notice, .black_pop .ignore_notice {
+	margin: 4px !important;
+}
+#extcreditmenu_menu .ignore_notice:hover, #g_upmine_menu .ignore_notice:hover, .black_pop .ignore_notice:hover {
+	background-position-y: -12px;
+}
+#g_upmine_menu li {
+	padding-left: 0 !important;
 }

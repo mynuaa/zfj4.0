@@ -10,9 +10,6 @@
 <!--{/if}-->
 <!--{if $_G['setting']['search'] && $slist}-->
 <div id="scbar" class="{if $_G['setting']['srchhotkeywords'] && count($_G['setting']['srchhotkeywords']) > 5}scbar_narrow {/if}cl">
-	<div class="zfj_scbar_bg">
-		
-	</div>
 	<form id="scbar_form" method="{if $_G[fid] && !empty($searchparams[url])}get{else}post{/if}" autocomplete="off" onsubmit="searchFocus($('scbar_txt'))" action="{if $_G[fid] && !empty($searchparams[url])}$searchparams[url]{else}search.php?searchsubmit=yes{/if}" target="_blank">
 		<input type="hidden" name="mod" id="scbar_mod" value="search" />
 		<input type="hidden" name="formhash" value="{FORMHASH}" />
@@ -29,11 +26,6 @@
 			<input type="hidden" name="q" id="cloudsearchquery" value="" />
 
 			<style>
-			#scbar { overflow: visible; position: relative; }
-			#sg{ background: #FFF; width:456px; border: 1px solid #B2C7DA; }
-			.scbar_narrow #sg { width: 316px; }
-			#sg li { padding:0 8px; line-height:30px; font-size:14px; }
-			#sg li span { color:#999; }
 			.sml { background:#FFF; cursor:default; }
 			.smo { background:#E5EDF2; cursor:default; }
             </style>
@@ -41,17 +33,19 @@
                 <div id="st_box" cellpadding="2" cellspacing="0"></div>
             </div>
 		<!--{/if}-->
-		<table cellspacing="0" cellpadding="0">
-			<tr>
-				<td class="zfj_scbarTxt_td"><input type="text" name="srchtxt" id="scbar_txt" value="{lang enter_content}" autocomplete="off" x-webkit-speech speech /></td>
-				<td class="zfj_scbarType_td"><a href="javascript:;" id="scbar_type" class="xg1" onclick="showMenu(this.id)" hidefocus="true">{lang search}</a></td>
-				<td class="zfj_scbarBtn_td"><button type="submit" name="searchsubmit" id="scbar_btn" sc="1" class="pn pnc" value="true"><strong class="xi2">{lang search}</strong></button></td>
-			</tr>
-		</table>
+		<div class="zfj_scbarTxt_div">
+			<input type="text" name="srchtxt" id="scbar_txt" placeholder="{lang enter_content}" autocomplete="off" x-webkit-speech speech>
+		</div>
+		<div class="zfj_scbarType_div">
+			<a href="javascript:;" id="scbar_type" class="xg1" onmouseover="showMenu(this.id)" hidefocus="true">{lang search}</a>
+			<ul id="scbar_type_menu" class="p_pop" style="display: none;"><!--{echo implode('', $slist);}--></ul>
+			<script type="text/javascript">
+				initSearchmenu('scbar', '$searchparams[url]');
+			</script>
+		</div>
+		<div class="zfj_scbarBtn_div">
+			<button type="submit" name="searchsubmit" id="scbar_btn" sc="1" class="pn pnc" value="true"></button>
+		</div>
 	</form>
 </div>
-<ul id="scbar_type_menu" class="p_pop" style="display: none;"><!--{echo implode('', $slist);}--></ul>
-<script type="text/javascript">
-	initSearchmenu('scbar', '$searchparams[url]');
-</script>
 <!--{/if}-->
